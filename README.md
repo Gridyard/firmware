@@ -17,4 +17,4 @@ There is no release yet.
 
 ## Security issues
 
-Report security issues to [kontakt@gridyard.de](mailto:kontakt@gridyard.de) instead of opening a public issue.
+Report security issues to [security@gridyard.de](mailto:security@gridyard.de) instead of opening a public issue.
