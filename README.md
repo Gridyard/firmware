@@ -18,3 +18,8 @@ There is no release yet.
 ## Security issues
 
 Report security issues to [security@gridyard.de](mailto:security@gridyard.de) instead of opening a public issue.
+
+## License
+
+The firmware is proprietary. You may download the images and install them on gridyard devices, see [LICENSE](LICENSE).
+[THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) lists the open-source components in the images and their licenses.
