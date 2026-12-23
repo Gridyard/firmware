@@ -17,6 +17,13 @@ There is no release yet.
 - The reader accepts only images signed with the gridyard key. It checks the signature itself, whichever way the image
   arrives, and returns to the previous version if the new one does not start properly.
 
+## Suggest a meter
+
+Is your meter missing in the list? Create your own meter profile in Home Assistant, check its values against the display
+of the meter, then choose **Suggest your meter for the list** in the options of the device. It opens a filled-in form
+here. The suggestion contains no readings, no meter number and nothing about your device. Once the meter is in the
+firmware, the reader recognizes it by itself.
+
 ## Security issues
 
 Report security issues to [security@gridyard.de](mailto:security@gridyard.de) instead of opening a public issue.

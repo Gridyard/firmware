@@ -1,0 +1,29 @@
+name: Suggest a meter
+description: A meter that is missing in the list works with your own meter profile in Home Assistant.
+title: "Meter: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        This repository is public. Home Assistant fills in this form: options of the gridyard device, **Suggest your
+        meter for the list**. Do not add readings, meter numbers, meter keys, addresses or photos of the meter.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggestion
+      description: >-
+        The text from Home Assistant, unchanged: manufacturer, model, how the device reads the meter, and the codes the
+        meter sends. It contains no readings.
+      render: json
+    validations:
+      required: true
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Check
+      options:
+        - label: I compared the values in Home Assistant with the display of the meter.
+          required: true
+        - label: This issue contains no readings, no meter number and no meter key.
+          required: true
