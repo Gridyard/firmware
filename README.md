@@ -8,10 +8,12 @@ There is no release yet.
 
 ## How updates will work
 
-- Each release contains the firmware image and a `manifest.json` with the version, a SHA-256 checksum and the release
-  notes.
-- Home Assistant reads the manifest of the latest release, downloads the image, checks the checksum and sends the
-  image to the reader on your network.
+- The reader comes in hardware variants. Each has its own firmware image and its own manifest in a release, for example
+  `smartmeter-8mb-v1.0.0.bin` and `smartmeter-8mb.json`.
+- The manifest names the version, the variant, the download address of the image with its size and SHA-256 checksum,
+  the version of the local API that a client needs to work with it, and the release notes.
+- Home Assistant reads the manifest for the variant of your reader from the latest release, downloads the image, checks
+  size and checksum, and sends the image to the reader on your network.
 - The reader accepts only images signed with the gridyard key. It checks the signature itself, whichever way the image
   arrives, and returns to the previous version if the new one does not start properly.
 
